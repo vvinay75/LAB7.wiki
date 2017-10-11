@@ -25,4 +25,4 @@ UMKC Student ID: 16252878
 > ## ![](https://github.com/revanthchakilam/5551_ASE_Assignments/raw/master/Lab8/Documentation/app4.jpeg)
 
 > ## After the user selects the date using the date picker the respective date must be placed in the date column. To achieve this the date is assigned with a ng-model and using the scope of the variable, the output of the date picker is assigned to the date value.
-> ## https://github.com/vvinay75/LAB7/blob/master/Documentation/Screenshot_2017-10-11-00-08-36-45.png?raw=true
+> ## ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/Screenshot_2017-10-11-00-08-36-45.png?raw=true)
