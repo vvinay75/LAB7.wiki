@@ -38,7 +38,7 @@ UMKC Student ID: 16252878
 > ## `Flash Light`
 
 > ## `Battery Status`
-> `![](https://github.com/vvinay75/LAB7/blob/master/Documentation/plugins%20page.png?raw=true)`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/plugins%20page.png?raw=true)
 
 
 
