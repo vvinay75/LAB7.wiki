@@ -40,7 +40,8 @@ UMKC Student ID: 16252878
 > ## `Battery Status`
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/plugins%20page.png?raw=true)
 
-> `## App Version: On clicking the app version button, a pop up will be shown displaying the installed version of the application.`
+> ## `App Version: On clicking the app version button, a pop up will be shown displaying the installed version of the application.`
+
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/version.jpeg?raw=true)
 
 
