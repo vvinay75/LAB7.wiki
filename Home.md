@@ -15,3 +15,11 @@ UMKC Student ID: 16252878
 * Used Yslow to analyze the performance of all my HTML
 
 * Deployed my application to my android device
+
+## 1. Used at least one Cordova plugin related to my project
+
+## Cordova Date Picker:
+![](https://github.com/vvinay75/LAB7/blob/master/Documentation/registration%20entry%20page.png?raw=true)
+
+> ## When the user tries to fill in the DOB, the date picker plugin pops up with an option to scroll and select a date which also picks the day. The time is the additional feature and can be implemented based on the requirement.
+> ## ![](https://github.com/revanthchakilam/5551_ASE_Assignments/raw/master/Lab8/Documentation/app4.jpeg)
