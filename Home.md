@@ -44,9 +44,9 @@ UMKC Student ID: 16252878
 
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/version.jpeg?raw=true)
 
-> `## code snippet`
+> ## `code snippet`
 
-> https://github.com/vvinay75/LAB7/blob/master/Documentation/code_appversion.JPG?raw=true
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_appversion.JPG?raw=true)
 
 
 
