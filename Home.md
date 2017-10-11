@@ -8,10 +8,10 @@ UMKC Student ID: 16252878
 
 ***
 ## Completed the following tasks
-`Extended my application which is created in Lab tutorial 6 with the following:`
+``Extended my application which is created in Lab tutorial 6 with the following:``
 
-Use at least one Cordova plugin related to your project
+`Used at least one Cordova plugin related to my project`
 
-Use Yslow to analyze the performance of all your HTML
+`Used Yslow to analyze the performance of all my HTML`
 
-Deploy your application to your android device
+`Deployed my application to my android device`
