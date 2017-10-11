@@ -8,7 +8,7 @@ UMKC Student ID: 16252878
 
 ***
 ## Completed the following tasks
-`## Extended my application which is created in Lab tutorial 6 with the following:`
+## `Extended my application which is created in Lab tutorial 6 with the following:`
 
 * Used at least one Cordova plugin related to my project
 
