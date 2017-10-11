@@ -31,6 +31,16 @@ UMKC Student ID: 16252878
 > ## ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_dateplugin.JPG?raw=true)
 
 
+## Additional plugins implemented and incorporated in the application
+
+> ## `App Version`
+
+> ## `Flash Light`
+
+> ## `Battery Status`
+> `![](https://github.com/vvinay75/LAB7/blob/master/Documentation/plugins%20page.png?raw=true)`
+
+
 
 
 
