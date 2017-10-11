@@ -135,24 +135,6 @@ Plugins page: This page has 5 cordova plugins implemented
 > ### Menu Page
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/left%20sidemenu.JPG?raw=true)
 
-## 2.Three unit test cases related to My application
-
-> ### npm init
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/unittestcases.JPG?raw=true)
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/unittest%20cases.JPG?raw=true)
-
-> ### npm phantom js
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/Phantonjs.JPG?raw=true)
-
-> ### karma init
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/karma2.JPG?raw=true)
-
-> ### karma config
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/karma1.JPG?raw=true)
-
-> ## Unit test cases result
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/testcase.JPG?raw=true)
-
 ## VALIDATIONS
 
 > ### Login page in mobile
