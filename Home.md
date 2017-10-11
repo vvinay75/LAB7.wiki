@@ -48,8 +48,115 @@ UMKC Student ID: 16252878
 
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_appversion.JPG?raw=true)
 
-[Flashlight on](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_flashon.JPG?raw=true)
+FlashLight:
 
+Flash on button switches the flashlight to ON mode.
+
+Flash off button switches the flashlight to OFF mode.
+
+
+Battery status: This plugin features the option to view the battery status whenever the power cable is plugged in and plugged out.
+
+Plugged in: A pop-up alerts the user displaying the mode of charging and the battery percentage status
+
+Plugged out: A pop-up alerts the user displaying the charging has been removed and the battery percentage status.
+
+
+
+code snippet
+
+
+2 - Use Yslow to analyze the performance of all your HTML
+
+YSlow analyzes web pages and suggests ways to improve their performance based on a set of rules.
+
+a) YSlow for login page
+
+b) YSlow for register page: When user prefers to create an account, he/she can view the register page
+
+c) Yslow for the plugins page
+
+d) Yslow for the Home page where the user can search any audio album
+
+e) YSlow for the Sign out page
+
+
+3 - Deploy your application to your android device
+
+Login Page: Login page contains 2 buttons, “Login” and “Create a new account”
+
+Register Page: Register page allows user to create a new account
+
+User can provide all the basic details, DOB using Cordova date picker and sign up which redirects to home page.
+
+Plugins page: This page has 5 cordova plugins implemented
+
+
+***
+
+## The application uses two API
+
+### 1- SoundCloud API - https://developers.soundcloud.com
+
+### 2- SoundCloud SDK
+
+ > ### The home page looks like below:
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/searchpage.JPG?raw=true)
+
+> ### The menu tab contains various options. When the user clicks on search option, it shows as below where user can search either the albums or singers.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/menu%20and%20search%20web.png?raw=true)
+
+> ### If the user searches with pop singer name, it gives the result as below.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/singer%20search.png?raw=true)
+
+> ### When the user selects the particular song, a pop up shows up with the option to play and user can either pause the song or close the pop-up window by hitting close option on right corner of the pop-up
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/popup%20of%20singer%20search%20video.png?raw=true)
+
+> ### When user hits the browse option in the menu on left hand side: The result displays with various options like different kinds of music. User have an option directly to select and listen to the music.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/different%20languages%20web.png?raw=true)
+
+> ### About us option from the menu bar will take the app to the developer site of the Sound cloud
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/soundcloud.com.png?raw=true)
+
+> ### On clicking the Sign out option, user can log off and has the option to go back to the home page.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/logoutweb.png?raw=true)
+
+## Also created a mobile application related to project. The Application having a good UI/UX.
+
+> ### Login Page
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/Loginmbl.JPG?raw=true)
+
+> ### Register page
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/register%20mbl.JPG?raw=true)
+
+> ### Home page
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/mbl%20search.JPG?raw=true)
+
+> ### Menu Page
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/left%20sidemenu.JPG?raw=true)
+
+## 2.Three unit test cases related to My application
+
+> ### npm init
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/unittestcases.JPG?raw=true)
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/unittest%20cases.JPG?raw=true)
+
+> ### npm phantom js
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/Phantonjs.JPG?raw=true)
+
+> ### karma init
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/karma2.JPG?raw=true)
+
+> ### karma config
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/karma1.JPG?raw=true)
+
+> ## Unit test cases result
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/testcase.JPG?raw=true)
+
+## VALIDATIONS
+
+> ### Login page in mobile
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/logincredentials.jpeg?raw=true)
 
 
 
