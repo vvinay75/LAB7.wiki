@@ -121,20 +121,6 @@ Plugins page: This page has 5 cordova plugins implemented
 > ### On clicking the Sign out option, user can log off and has the option to go back to the home page.
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/logoutweb.png?raw=true)
 
-## Also created a mobile application related to project. The Application having a good UI/UX.
-
-> ### Login Page
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/Loginmbl.JPG?raw=true)
-
-> ### Register page
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/register%20mbl.JPG?raw=true)
-
-> ### Home page
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/mbl%20search.JPG?raw=true)
-
-> ### Menu Page
-![](https://github.com/vvinay75/LAB6/blob/master/Documentation/left%20sidemenu.JPG?raw=true)
-
 ## VALIDATIONS
 
 > ### Login page in mobile
