@@ -82,7 +82,7 @@ UMKC Student ID: 16252878
 > ## `c) Yslow for the plugins page`
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/plugin%20webpage%20yslow.png?raw=true)
 
-> ## `d) Yslow for the Home page where the user can search any audio album`
+> ## `d) Yslow for GRADE and STASTICS for the Home page where the user can search any audio album `
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/search%20and%20menu%20y%20slow.png?raw=true)
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/yslow%20searchpage.png?raw=true)
 
@@ -90,7 +90,7 @@ UMKC Student ID: 16252878
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/yslow%20signout%20page.png?raw=true)
 
 
-# 3 - Deploy your application to your android device
+# 3 - Deploying my application to your android device
 
 > ## `Login Page: Login page contains 2 buttons, “Login” and “Create a new account and credentials entered”`
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/enteredloginpage.png?raw=true)
