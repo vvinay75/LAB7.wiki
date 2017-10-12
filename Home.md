@@ -50,23 +50,26 @@ UMKC Student ID: 16252878
 
 FlashLight:
 
-Flash on button switches the flashlight to ON mode.
+> ## `Flash on button switches the flashlight to ON mode.`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_flashon.JPG?raw=true)
 
-Flash off button switches the flashlight to OFF mode.
-
-
-Battery status: This plugin features the option to view the battery status whenever the power cable is plugged in and plugged out.
-
-Plugged in: A pop-up alerts the user displaying the mode of charging and the battery percentage status
-
-Plugged out: A pop-up alerts the user displaying the charging has been removed and the battery percentage status.
+> ## `Flash off button switches the flashlight to OFF mode.`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_flashoff.JPG?raw=true)
 
 
+## Battery status: This plugin features the option to view the battery status whenever the power cable is plugged in and plugged out.
 
-code snippet
+> ## `Plugged in: A pop-up alerts the user displaying the mode of charging and the battery percentage status`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/battery%20alert.jpeg?raw=true)
+
+> ## `Plugged out: A pop-up alerts the user displaying the charging has been removed and the battery percentage status.`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/charger%20removed%20battery.jpeg?raw=true)
+
+> ## `code snippet`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_batteryplugin.JPG?raw=true)
 
 
-2 - Use Yslow to analyze the performance of all your HTML
+# 2 - Use Yslow to analyze the performance of all your HTML
 
 YSlow analyzes web pages and suggests ways to improve their performance based on a set of rules.
 
