@@ -95,12 +95,15 @@ UMKC Student ID: 16252878
 > ## `Login Page: Login page contains 2 buttons, “Login” and “Create a new account and credentials entered”`
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/enteredloginpage.png?raw=true)
 
-## `Register Page: Register page allows user to create a new account`
+> ## `Register Page: Register page allows user to create a new account`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/registration%20entry%20page.png?raw=true)
 
 
-User can provide all the basic details, DOB using Cordova date picker and sign up which redirects to home page.
+> ## `User can provide all the basic details, DOB using Cordova date picker and sign up which redirects to home page.`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/enteredregistration%20page.png?raw=true)
 
-Plugins page: This page has 5 cordova plugins implemented
+> ## `Plugins page: This page has 5 cordova plugins implemented`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/mbl%20plugin%20page.jpeg?raw=true)
 
 
 ***
