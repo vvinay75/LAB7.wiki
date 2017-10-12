@@ -48,7 +48,7 @@ UMKC Student ID: 16252878
 
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_appversion.JPG?raw=true)
 
-FlashLight:
+# FlashLight:
 
 > ## `Flash on button switches the flashlight to ON mode.`
 > ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/code_flashon.JPG?raw=true)
@@ -71,24 +71,32 @@ FlashLight:
 
 # 2 - Use Yslow to analyze the performance of all your HTML
 
-YSlow analyzes web pages and suggests ways to improve their performance based on a set of rules.
+## `YSlow analyzes web pages and suggests ways to improve their performance based on a set of rules`
 
-a) YSlow for login page
+> ## `a) YSlow for login page`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/yslowlogin%20page.png?raw=true)
 
-b) YSlow for register page: When user prefers to create an account, he/she can view the register page
+> ## `b) YSlow for register page: When user prefers to create an account, he/she can view the register page`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/yslow%20registerpage.png?raw=true)
 
-c) Yslow for the plugins page
+> ## `c) Yslow for the plugins page`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/plugin%20webpage%20yslow.png?raw=true)
 
-d) Yslow for the Home page where the user can search any audio album
+> ## `d) Yslow for the Home page where the user can search any audio album`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/search%20and%20menu%20y%20slow.png?raw=true)
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/yslow%20searchpage.png?raw=true)
 
-e) YSlow for the Sign out page
+> ## `e) YSlow for the Sign out page`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/yslow%20signout%20page.png?raw=true)
 
 
-3 - Deploy your application to your android device
+# 3 - Deploy your application to your android device
 
-Login Page: Login page contains 2 buttons, “Login” and “Create a new account”
+> ## `Login Page: Login page contains 2 buttons, “Login” and “Create a new account and credentials entered”`
+> ![](https://github.com/vvinay75/LAB7/blob/master/Documentation/enteredloginpage.png?raw=true)
 
-Register Page: Register page allows user to create a new account
+## `Register Page: Register page allows user to create a new account`
+
 
 User can provide all the basic details, DOB using Cordova date picker and sign up which redirects to home page.
 
